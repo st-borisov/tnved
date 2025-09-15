@@ -1,0 +1,68 @@
+
+.ask-ai__block {
+	padding: 2.125rem 2rem;
+	background: linear-gradient(0deg, rgba(31, 41, 55, 0), rgba(31, 41, 55, 0)), linear-gradient(90deg, #EFF6FF 0%, #DBEAFE 100%);
+	box-shadow: 0rem .0625rem .125rem 0rem rgba(0, 0, 0, 0.05);
+	border-radius: .75rem;
+}
+.ask-ai__title {
+	@include bold;
+}
+.ask-ai__text {
+	margin-top: .75rem;
+}
+.ask-ai__content {
+	margin-top: 1.5rem;
+}
+.ask-ai__textarea {
+	line-height: 0;
+	position: relative;
+	.textarea {
+		padding: 1rem 11.6875rem 1rem 1rem;
+	}
+}
+.ask-ai__btn {
+	position: absolute;
+	right: 1rem;
+	bottom: 1rem;
+}
+.ask-ai__example {
+	margin-top: 1rem;
+	display: flex;
+	gap: .5rem;
+}
+.ask-ai__example_icon {
+	min-width: 1.25rem;
+	height: 1.25rem;
+	svg {
+		width: 100%;
+	}
+}
+.ask-ai__example_text {
+	font-size: .875rem;
+	span {
+		@include bold;
+	}
+}
+
+@media screen and (max-width: 992px) {
+	.ask-ai__title {
+		max-width: 36.25rem;
+	}
+}
+
+@media screen and (max-width: 576px) {
+	.ask-ai__block {
+		padding: 1.5rem;
+	}
+	.ask-ai__btn {
+		position: initial;
+		width: 100%;
+		margin-top: .75rem;
+	}
+	.ask-ai__textarea {
+		.textarea {
+			padding: 1rem;
+		}
+	}
+}

@@ -1,0 +1,56 @@
+
+.clients__title {
+	text-align: center;
+}
+.clients__cols {
+	margin-top: 2rem;
+	@include col-two;
+	gap: 2rem;
+}
+.clients__col {
+	padding: 2rem 1.5625rem 2rem;
+}
+.clients__icon {
+	width: 3.5rem;
+	height: 3.5rem;
+	border-radius: 50%;
+	background-color: #DBEAFE;
+	@include center-full;
+	.box {
+		width: 2.25rem;
+		height: 2.25rem;
+	}
+}
+.clients__content {
+	margin-top: 2rem;
+}
+.clients-list {
+	margin-top: 1.5rem;
+	@include column;
+	gap: .75rem;
+}
+.clients-list__item {
+	display: flex;
+	gap: .5rem;
+	&::before {
+		content: '';
+		background-image: url(../img/interface/item-icon-3.svg);
+		@include img;
+		display: block;
+		min-width: 1.375rem;
+		height: 1.375rem;
+	}
+}
+
+@media screen and (max-width: 576px) {
+	.clients__cols {
+		@include col-one;
+		gap: 1.5rem;
+	}
+	.clients__col {
+		padding: 1.5rem;
+	}
+	.clients__content {
+		margin-top: 1.5rem;
+	}
+}

@@ -1,0 +1,10 @@
+.catalog-cards__pagination {
+	margin-top: 4rem;
+	@include center-full;
+}
+
+@media screen and (max-width: 576px) {
+	.catalog-cards__pagination {
+		margin-top: 3rem;
+	}
+}

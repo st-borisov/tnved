@@ -1,0 +1,17 @@
+.catalog-results {
+	padding: 1rem 0;
+	margin: .75rem 0;
+}
+.catalog-results__text {
+	span {
+		color: var(--accent);
+		@include semi;
+	}
+}
+
+@media screen and (max-width: 992px) {
+	.catalog-results {
+		padding-bottom: 0;
+		margin-bottom: 0;
+	}
+}

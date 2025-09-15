@@ -1,0 +1,90 @@
+
+.library__block {
+	position: relative;
+	@include between;
+}
+
+.library__title {
+	max-width: 23.125rem;
+	width: 100%;
+}
+
+.library__image {
+	position: absolute;
+	left: 0;
+	top: 0;
+	width: 40rem;
+	height: 100%;
+	&::before {
+		content: '';
+		position: absolute;
+		width: 100%;
+		height: 100%;
+		right: 0;
+		top: 0;
+		background: linear-gradient(90deg, rgba(255, 255, 255, 0) 64.22%, #FFFFFF 95.17%);
+	}
+	img {
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
+	}
+}
+.library__right {
+	max-width: 35rem;
+	width: 100%;
+}
+.library__wrapper {
+	@include column-start;
+	gap: 1.5rem;
+}
+.library__desc {
+	@include column;
+	gap: .75rem;
+}
+.library__quote {
+	background-color: #EFF6FF;
+	border-left: .25rem solid var(--accent);
+	border-radius: .5rem;
+	padding: 1.125rem 1.5rem;
+}
+.library__list {
+	@include column;
+	gap: .75rem;
+}
+.library__item {
+	@include center-stroke;
+	gap: .5rem;
+}
+.library__icon {
+	min-width: 1.375rem;
+	height: 1.375rem;
+}
+
+.library__btn {
+	margin-top: 1.875rem;
+}
+
+@media screen and (max-width: 992px) {
+	.library__block {
+		flex-direction: column-reverse;
+	}
+	.library__image {
+		position: relative;
+		width: 100%;
+		height: 21.875rem;
+	}
+	.library__right {
+		padding: 2rem;
+		max-width: 100%;
+	}
+}
+
+@media screen and (max-width: 576px) {
+	.library__right {
+		padding: 1.5rem;
+	}
+	.library__image {
+		height: auto;
+	}
+}

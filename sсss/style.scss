@@ -1,0 +1,27 @@
+@import '_normalize';
+@import '_choices.min';
+@import '_fonts';
+@import '_colors';
+@import '_interface';
+
+@import 'blocks/_header';
+@import 'blocks/_footer';
+@import 'blocks/_modal';
+
+@import 'blocks/index/_main';
+@import 'blocks/index/_benefits';
+@import 'blocks/index/_help';
+@import 'blocks/index/_instruction';
+@import 'blocks/index/_library';
+@import 'blocks/index/_clients';
+@import 'blocks/index/_join';
+
+@import 'blocks/code/_code-block';
+@import 'blocks/code/_examples';
+@import 'blocks/code/_ask-ai';
+@import 'blocks/code/_recommend';
+
+@import 'blocks/catalog/_catalog-filter';
+@import 'blocks/catalog/_catalog-results';
+@import 'blocks/catalog/_catalog-cards';
+@import 'blocks/catalog/_offers';

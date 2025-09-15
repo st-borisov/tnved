@@ -1,0 +1,115 @@
+
+.examples__header {
+	@include between-center;
+}
+.examples__cards {
+	margin-top: 2rem;
+}
+.examples-card {
+	padding: 1.5rem;
+	margin-bottom: .75rem;
+	&:last-child {
+		margin-bottom: 0;
+	}
+}
+.examples-card__header {
+	@include between;
+	gap: 1.5rem;
+}
+.examples-card__name {
+	font-size: 1.125rem;
+	line-height: 1.2;
+	@include bold;
+}
+.examples-card__date {
+	margin-top: .75rem;
+	@include center-stroke;
+	gap: .5rem;
+}
+.examples-card__date_icon {
+	width: 1.25rem;
+	height: 1.25rem;
+	svg {
+		width: 100%;
+	}
+}
+.examples-card__date_text {
+	color: #374151;
+	font-size: .875rem;
+}
+
+.examples-card__text {
+	margin-top: 1.5rem;
+}
+.examples-card__bottom {
+	margin-top: 2rem;
+	.accordion__item:not(.accordion__item_show) {
+		.accordion__body {
+			display: none
+		}
+	} 
+	.accordion__header {
+		cursor: pointer;
+		transition: 0.3s ease-out;
+		@include between-center;
+	}
+}
+
+.examples-card__person {
+	@include center-stroke;
+	gap: .5rem;
+}
+.examples-card__person_icon {
+	width: 1rem;
+	height: 1rem;
+	svg {
+		width: 100%;
+	}
+}
+.examples-card__person_name {
+	font-size: .875rem;
+	color: #374151;
+}
+.examples-card__wrap {
+	padding-top: 1.5rem;
+}
+.examples-card__comment {
+	padding-top: 1.5rem;
+	border-top: .0625rem solid rgba(31, 41, 55, 0.1);
+}
+.examples-card__group {
+	margin-bottom: 1rem;
+	&:last-child {
+		margin-bottom: 0;
+	}
+}
+.examples-card__label {
+	font-size: .875rem;
+	@include med;
+	margin-bottom: .75rem;
+}
+.examles__bottom {
+	margin-top: 2rem;
+	@include center-full;
+}
+
+@media screen and (max-width: 576px) {
+	.examples__header {
+		flex-direction: column;
+		align-items: flex-start;
+		gap: 1rem;
+	}
+	.examples__add-case {
+		width: 100%;
+	}
+	.examples__cards {
+		margin-top: 1.5rem;
+	}
+	.examples-card__header {
+		flex-direction: column;
+		gap: 1rem;
+	}
+	.examples-card__bottom {
+		margin-top: 1.5rem;
+	}
+}

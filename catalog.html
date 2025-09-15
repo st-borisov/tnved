@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="format-detection" content="telephone=no">
+	<title>Каталог кодов</title>
+	<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="catalog-page">
+
+	<div class="wrapper">
+
+		<header class="header">
+			<div class="container">
+				<div class="header__block">
+					<a href="#" class="header__logo">
+						<img src="img/header/logo.png" alt="лого">
+					</a>
+					<div class="header-burger__menu">
+						<div class="header-menu">
+							<ul>
+								<li><a href="#" class="active">Главная</a></li>
+								<li><a href="">Каталог</a></li>
+								<li><a href="">ИИ-помощник</a></li>
+								<li><a href="">О проекте</a></li>
+							</ul>
+						</div>
+						<div class="header__buttons">
+							<a href="#" class="header__login btn-2">Войти</a>
+							<a href="#" class="header__registration accent-btn">Регистрация</a>
+						</div>
+					</div>
+					<div class="header-burger">
+						<span class="header-burger__line"></span>
+					</div>
+				</div>
+			</div>
+		</header>
+
+		<main>
+
+			<!-- фильтр -->
+			<section class="catalog-filter">
+				<div class="container">
+					<div class="catalog-filter__block">
+						<div class="catalog-filter__group">
+							<div class="catalog-filter__header">
+								<h1 class="name catalog-filter__title">Каталог кодов ТН ВЭД</h1>
+								<div class="catalog-filter__sorting">
+									<p class="catalog-filter__label">Сортировать по:</p>
+									<div class="catalog-filter__select">
+										<select name="" id="" class="select">
+											<option value="1">Популярность</option>
+											<option value="2">Популярность 2</option>
+											<option value="3">Популярность 3</option>
+										</select>
+									</div>
+								</div>
+							</div>
+							<div class="catalog-filter__search">
+								<div class="search__input">
+									<input type="search" name="" id="" placeholder="Введите название продукта, описание или код ТН ВЭД">
+								</div>
+								<button class="accent-btn search__btn">Поиск</button>
+							</div>
+						</div>
+						<div class="catalog-filter__cols">
+							<div class="catalog-filter__col">
+								<p class="catalog-filter__name">Тип продукта</p>
+								<div class="catalog-filter__select">
+									<select name="" id="" class="select">
+										<option value="">Все типы продуктов</option>
+										<option value="">Все типы продуктов 2</option>
+										<option value="">Все типы продуктов 3</option>
+									</select>
+								</div>
+							</div>
+							<div class="catalog-filter__col">
+								<p class="catalog-filter__name">Материал</p>
+								<div class="catalog-filter__select">
+									<select name="" id="" class="select">
+										<option value="">Все материалы</option>
+										<option value="">Все материалы 2</option>
+										<option value="">Все материалы 3</option>
+									</select>
+								</div>
+							</div>
+							<div class="catalog-filter__col">
+								<p class="catalog-filter__name">Цель</p>
+								<div class="catalog-filter__select">
+									<select name="" id="" class="select">
+										<option value="">Все цели</option>
+										<option value="">Все цели 2</option>
+										<option value="">Все цели 3</option>
+									</select>
+								</div>
+							</div>
+						</div>
+						<div class="catalog-filter__bottom">
+							<div class="catalog-filter__details">
+								<button class="catalog-filter__extended">
+									<div class="catalog-filter__extended_icon">
+										<svg width="19" height="20" viewBox="0 0 19 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+											<path
+												d="M8.66667 14.5H11.3333V13.1667H8.66667V14.5ZM4 6.5V7.83333H16V6.5H4ZM6 11.1667H14V9.83333H6V11.1667Z"
+												fill="#1379F6" />
+										</svg>
+									</div>
+									<span class="catalog-filter__extended_text">Расширенные фильтры</span>
+								</button>
+								<button class="catalog-filter__reset">
+									<div class="catalog-filter__reset_icon">
+										<svg width="19" height="20" viewBox="0 0 19 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+											<path
+												d="M5.57908 5.086C6.15974 4.58333 6.80974 4.19333 7.52908 3.916C8.26574 3.63867 9.03274 3.5 9.83008 3.5C10.7141 3.5 11.5591 3.669 12.3651 4.007C13.1364 4.33633 13.8232 4.80217 14.4256 5.4045C15.0279 6.00683 15.4937 6.69367 15.8231 7.465C16.1611 8.271 16.3301 9.116 16.3301 10C16.3301 10.6847 16.2261 11.3477 16.0181 11.989C15.8187 12.613 15.5284 13.1937 15.1471 13.731L13.0801 10H15.0301C15.0301 9.05533 14.7917 8.18 14.3151 7.374C13.8557 6.594 13.2361 5.97433 12.4561 5.515C11.6501 5.03833 10.7747 4.8 9.83008 4.8C9.14541 4.8 8.48674 4.93 7.85408 5.19C7.24741 5.44133 6.70574 5.79233 6.22908 6.243L5.57908 5.086ZM14.0811 14.914C13.5004 15.4167 12.8504 15.8067 12.1311 16.084C11.3944 16.3613 10.6274 16.5 9.83008 16.5C8.94608 16.5 8.10108 16.331 7.29508 15.993C6.52374 15.6637 5.83691 15.1978 5.23458 14.5955C4.63224 13.9932 4.16641 13.3063 3.83708 12.535C3.49908 11.729 3.33008 10.884 3.33008 10C3.33008 9.31533 3.43408 8.65233 3.64208 8.011C3.84141 7.387 4.13174 6.80633 4.51308 6.269L6.58008 10H4.63008C4.63008 10.9447 4.86841 11.82 5.34508 12.626C5.80441 13.406 6.42408 14.0257 7.20408 14.485C8.01008 14.9617 8.88541 15.2 9.83008 15.2C10.5147 15.2 11.1734 15.07 11.8061 14.81C12.4127 14.5587 12.9544 14.2077 13.4311 13.757L14.0811 14.914Z"
+												fill="#1F2937" />
+										</svg>
+									</div>
+									<span class="catalog-filter__reset_text">Сбросить все</span>
+								</button>
+							</div>
+							<div class="catalog-filter__switches">
+								<div class="catalog-filter__switch">
+									<label for="filter-switch" class="catalog-filter__switch_label">Только с кейсами:</label>
+									<label class="checkbox-ios" id="">
+										<input type="checkbox" id="filter-switch">
+										<span class="checkbox-ios-switch"></span>
+									</label>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- результаты -->
+			<section class="catalog-results">
+				<div class="container">
+					<div class="catalog-results__block">
+						<div class="catalog-results__data">
+							<p class="catalog-results__text">Показано <span>1248</span> результатов</p>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- коды -->
+			<section class="catalog-cards section-p">
+				<div class="container">
+					<div class="catalog-cards__block">
+						<div class="catalog-cards__cards code-cards">
+							<div class="code-card card">
+								<div class="code-card__top">
+									<div class="code-card__header">
+										<div class="code-card__group">
+											<p class="code-card__num">8471300000</p>
+											<p class="code-card__name">Ноутбуки</p>
+										</div>
+										<div class="code-card__cases">
+											<div class="code-card__cases_icon">
+												<svg width="16" height="17" viewBox="0 0 16 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+													<path fill-rule="evenodd" clip-rule="evenodd"
+														d="M2.78133 2.61459C2 3.39525 2 4.65259 2 7.16658V9.83325C2 12.3473 2 13.6046 2.78133 14.3853C3.56267 15.1659 4.81933 15.1666 7.33333 15.1666H8.66667C11.1807 15.1666 12.438 15.1666 13.2187 14.3853C13.9993 13.6039 14 12.3473 14 9.83325V7.16658C14 4.65259 14 3.39525 13.2187 2.61459C12.4373 1.83392 11.1807 1.83325 8.66667 1.83325H7.33333C4.81933 1.83325 3.562 1.83325 2.78133 2.61459ZM5.33333 6.66658C5.20073 6.66658 5.07355 6.71926 4.97978 6.81303C4.88601 6.9068 4.83333 7.03398 4.83333 7.16658C4.83333 7.29919 4.88601 7.42637 4.97978 7.52014C5.07355 7.61391 5.20073 7.66658 5.33333 7.66658H10.6667C10.7993 7.66658 10.9265 7.61391 11.0202 7.52014C11.114 7.42637 11.1667 7.29919 11.1667 7.16658C11.1667 7.03398 11.114 6.9068 11.0202 6.81303C10.9265 6.71926 10.7993 6.66658 10.6667 6.66658H5.33333ZM5.33333 9.33325C5.20073 9.33325 5.07355 9.38593 4.97978 9.4797C4.88601 9.57347 4.83333 9.70064 4.83333 9.83325C4.83333 9.96586 4.88601 10.093 4.97978 10.1868C5.07355 10.2806 5.20073 10.3333 5.33333 10.3333H8.66667C8.79927 10.3333 8.92645 10.2806 9.02022 10.1868C9.11399 10.093 9.16667 9.96586 9.16667 9.83325C9.16667 9.70064 9.11399 9.57347 9.02022 9.4797C8.92645 9.38593 8.79927 9.33325 8.66667 9.33325H5.33333Z"
+														fill="#1379F6" />
+												</svg>
+											</div>
+											<span class="code-card__cases_text">124 кейса</span>
+										</div>
+									</div>
+									<div class="code-card__text">
+										<p>Смартфоны, сотовые телефоны и другие беспроводные сетевые телефоны. Включает устройства,
+											способные принимать и передавать голос Смартфоны, сотовые телефоны и другие беспроводные сетевые
+											телефоны. Включает устройства,
+											способные принимать и передавать голос</p>
+									</div>
+								</div>
+								<div class="code-card__bottom">
+									<div class="code-card__tags tags">
+										<div class="tag">
+											<span class="tag-name">Электроника</span>
+										</div>
+										<div class="tag">
+											<span class="tag-name">Потребительский</span>
+										</div>
+									</div>
+									<a href="" class="code-card__link">
+										<svg width="26" height="26" viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+											<path d="M20.584 13L14.084 6.5M20.584 13L14.084 19.5M20.584 13H5.41732" stroke="#1379F6"
+												stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+										</svg>
+									</a>
+								</div>
+							</div>
+							<div class="code-card card">
+								<div class="code-card__top">
+									<div class="code-card__header">
+										<div class="code-card__group">
+											<p class="code-card__num">8471300000</p>
+											<p class="code-card__name">Ноутбуки</p>
+										</div>
+										<div class="code-card__cases">
+											<div class="code-card__cases_icon">
+												<svg width="16" height="17" viewBox="0 0 16 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+													<path fill-rule="evenodd" clip-rule="evenodd"
+														d="M2.78133 2.61459C2 3.39525 2 4.65259 2 7.16658V9.83325C2 12.3473 2 13.6046 2.78133 14.3853C3.56267 15.1659 4.81933 15.1666 7.33333 15.1666H8.66667C11.1807 15.1666 12.438 15.1666 13.2187 14.3853C13.9993 13.6039 14 12.3473 14 9.83325V7.16658C14 4.65259 14 3.39525 13.2187 2.61459C12.4373 1.83392 11.1807 1.83325 8.66667 1.83325H7.33333C4.81933 1.83325 3.562 1.83325 2.78133 2.61459ZM5.33333 6.66658C5.20073 6.66658 5.07355 6.71926 4.97978 6.81303C4.88601 6.9068 4.83333 7.03398 4.83333 7.16658C4.83333 7.29919 4.88601 7.42637 4.97978 7.52014C5.07355 7.61391 5.20073 7.66658 5.33333 7.66658H10.6667C10.7993 7.66658 10.9265 7.61391 11.0202 7.52014C11.114 7.42637 11.1667 7.29919 11.1667 7.16658C11.1667 7.03398 11.114 6.9068 11.0202 6.81303C10.9265 6.71926 10.7993 6.66658 10.6667 6.66658H5.33333ZM5.33333 9.33325C5.20073 9.33325 5.07355 9.38593 4.97978 9.4797C4.88601 9.57347 4.83333 9.70064 4.83333 9.83325C4.83333 9.96586 4.88601 10.093 4.97978 10.1868C5.07355 10.2806 5.20073 10.3333 5.33333 10.3333H8.66667C8.79927 10.3333 8.92645 10.2806 9.02022 10.1868C9.11399 10.093 9.16667 9.96586 9.16667 9.83325C9.16667 9.70064 9.11399 9.57347 9.02022 9.4797C8.92645 9.38593 8.79927 9.33325 8.66667 9.33325H5.33333Z"
+														fill="#1379F6" />
+												</svg>
+											</div>
+											<span class="code-card__cases_text">124 кейса</span>
+										</div>
+									</div>
+									<div class="code-card__text">
+										<p>Смартфоны, сотовые телефоны и другие беспроводные сетевые телефоны. Включает устройства,
+											способные принимать и передавать голос Смартфоны, сотовые телефоны и другие беспроводные сетевые
+											телефоны. Включает устройства,
+											способные принимать и передавать голос</p>
+									</div>
+								</div>
+								<div class="code-card__bottom">
+									<div class="code-card__tags tags">
+										<div class="tag">
+											<span class="tag-name">Электроника</span>
+										</div>
+										<div class="tag">
+											<span class="tag-name">Потребительский</span>
+										</div>
+									</div>
+									<a href="" class="code-card__link">
+										<svg width="26" height="26" viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+											<path d="M20.584 13L14.084 6.5M20.584 13L14.084 19.5M20.584 13H5.41732" stroke="#1379F6"
+												stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+										</svg>
+									</a>
+								</div>
+							</div>
+							<div class="code-card card">
+								<div class="code-card__top">
+									<div class="code-card__header">
+										<div class="code-card__group">
+											<p class="code-card__num">8471300000</p>
+											<p class="code-card__name">Ноутбуки</p>
+										</div>
+										<div class="code-card__cases">
+											<div class="code-card__cases_icon">
+												<svg width="16" height="17" viewBox="0 0 16 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+													<path fill-rule="evenodd" clip-rule="evenodd"
+														d="M2.78133 2.61459C2 3.39525 2 4.65259 2 7.16658V9.83325C2 12.3473 2 13.6046 2.78133 14.3853C3.56267 15.1659 4.81933 15.1666 7.33333 15.1666H8.66667C11.1807 15.1666 12.438 15.1666 13.2187 14.3853C13.9993 13.6039 14 12.3473 14 9.83325V7.16658C14 4.65259 14 3.39525 13.2187 2.61459C12.4373 1.83392 11.1807 1.83325 8.66667 1.83325H7.33333C4.81933 1.83325 3.562 1.83325 2.78133 2.61459ZM5.33333 6.66658C5.20073 6.66658 5.07355 6.71926 4.97978 6.81303C4.88601 6.9068 4.83333 7.03398 4.83333 7.16658C4.83333 7.29919 4.88601 7.42637 4.97978 7.52014C5.07355 7.61391 5.20073 7.66658 5.33333 7.66658H10.6667C10.7993 7.66658 10.9265 7.61391 11.0202 7.52014C11.114 7.42637 11.1667 7.29919 11.1667 7.16658C11.1667 7.03398 11.114 6.9068 11.0202 6.81303C10.9265 6.71926 10.7993 6.66658 10.6667 6.66658H5.33333ZM5.33333 9.33325C5.20073 9.33325 5.07355 9.38593 4.97978 9.4797C4.88601 9.57347 4.83333 9.70064 4.83333 9.83325C4.83333 9.96586 4.88601 10.093 4.97978 10.1868C5.07355 10.2806 5.20073 10.3333 5.33333 10.3333H8.66667C8.79927 10.3333 8.92645 10.2806 9.02022 10.1868C9.11399 10.093 9.16667 9.96586 9.16667 9.83325C9.16667 9.70064 9.11399 9.57347 9.02022 9.4797C8.92645 9.38593 8.79927 9.33325 8.66667 9.33325H5.33333Z"
+														fill="#1379F6" />
+												</svg>
+											</div>
+											<span class="code-card__cases_text">124 кейса</span>
+										</div>
+									</div>
+									<div class="code-card__text">
+										<p>Смартфоны, сотовые телефоны и другие беспроводные сетевые телефоны. Включает устройства,
+											способные принимать и передавать голос Смартфоны, сотовые телефоны и другие беспроводные сетевые
+											телефоны. Включает устройства,
+											способные принимать и передавать голос</p>
+									</div>
+								</div>
+								<div class="code-card__bottom">
+									<div class="code-card__tags tags">
+										<div class="tag">
+											<span class="tag-name">Электроника</span>
+										</div>
+										<div class="tag">
+											<span class="tag-name">Потребительский</span>
+										</div>
+									</div>
+									<a href="" class="code-card__link">
+										<svg width="26" height="26" viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+											<path d="M20.584 13L14.084 6.5M20.584 13L14.084 19.5M20.584 13H5.41732" stroke="#1379F6"
+												stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+										</svg>
+									</a>
+								</div>
+							</div>
+							<div class="code-card card">
+								<div class="code-card__top">
+									<div class="code-card__header">
+										<div class="code-card__group">
+											<p class="code-card__num">8471300000</p>
+											<p class="code-card__name">Ноутбуки</p>
+										</div>
+										<div class="code-card__cases">
+											<div class="code-card__cases_icon">
+												<svg width="16" height="17" viewBox="0 0 16 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+													<path fill-rule="evenodd" clip-rule="evenodd"
+														d="M2.78133 2.61459C2 3.39525 2 4.65259 2 7.16658V9.83325C2 12.3473 2 13.6046 2.78133 14.3853C3.56267 15.1659 4.81933 15.1666 7.33333 15.1666H8.66667C11.1807 15.1666 12.438 15.1666 13.2187 14.3853C13.9993 13.6039 14 12.3473 14 9.83325V7.16658C14 4.65259 14 3.39525 13.2187 2.61459C12.4373 1.83392 11.1807 1.83325 8.66667 1.83325H7.33333C4.81933 1.83325 3.562 1.83325 2.78133 2.61459ZM5.33333 6.66658C5.20073 6.66658 5.07355 6.71926 4.97978 6.81303C4.88601 6.9068 4.83333 7.03398 4.83333 7.16658C4.83333 7.29919 4.88601 7.42637 4.97978 7.52014C5.07355 7.61391 5.20073 7.66658 5.33333 7.66658H10.6667C10.7993 7.66658 10.9265 7.61391 11.0202 7.52014C11.114 7.42637 11.1667 7.29919 11.1667 7.16658C11.1667 7.03398 11.114 6.9068 11.0202 6.81303C10.9265 6.71926 10.7993 6.66658 10.6667 6.66658H5.33333ZM5.33333 9.33325C5.20073 9.33325 5.07355 9.38593 4.97978 9.4797C4.88601 9.57347 4.83333 9.70064 4.83333 9.83325C4.83333 9.96586 4.88601 10.093 4.97978 10.1868C5.07355 10.2806 5.20073 10.3333 5.33333 10.3333H8.66667C8.79927 10.3333 8.92645 10.2806 9.02022 10.1868C9.11399 10.093 9.16667 9.96586 9.16667 9.83325C9.16667 9.70064 9.11399 9.57347 9.02022 9.4797C8.92645 9.38593 8.79927 9.33325 8.66667 9.33325H5.33333Z"
+														fill="#1379F6" />
+												</svg>
+											</div>
+											<span class="code-card__cases_text">124 кейса</span>
+										</div>
+									</div>
+									<div class="code-card__text">
+										<p>Смартфоны, сотовые телефоны и другие беспроводные сетевые телефоны. Включает устройства,
+											способные принимать и передавать голос Смартфоны, сотовые телефоны и другие беспроводные сетевые
+											телефоны. Включает устройства,
+											способные принимать и передавать голос</p>
+									</div>
+								</div>
+								<div class="code-card__bottom">
+									<div class="code-card__tags tags">
+										<div class="tag">
+											<span class="tag-name">Электроника</span>
+										</div>
+										<div class="tag">
+											<span class="tag-name">Потребительский</span>
+										</div>
+									</div>
+									<a href="" class="code-card__link">
+										<svg width="26" height="26" viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+											<path d="M20.584 13L14.084 6.5M20.584 13L14.084 19.5M20.584 13H5.41732" stroke="#1379F6"
+												stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+										</svg>
+									</a>
+								</div>
+							</div>
+						</div>
+						<div class="catalog-cards__pagination pagination">
+							<ul class="pagination-pages">
+								<li class="pagination-item pagination-prev">
+									<a href="#" class="pagination-link">
+										<svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+											<path d="M11.6667 5.83329L7.5 9.99996L11.6667 14.1666" stroke="#1379F6" stroke-width="2"
+												stroke-linecap="round" stroke-linejoin="round" />
+										</svg>
+									</a>
+								</li>
+								<li class="pagination-item">
+									<a href="#" class="pagination-link is-active">1</a>
+								</li>
+								<li class="pagination-item">
+									<a href="#" class="pagination-link">2</a>
+								</li>
+								<li class="pagination-item">
+									<a href="#" class="pagination-link">3</a>
+								</li>
+								<li class="pagination-item pagination-ellipsis">
+									<span class="pagination-link">…</span>
+								</li>
+								<li class="pagination-item">
+									<a href="#" class="pagination-link">12</a>
+								</li>
+								<li class="pagination-item pagination-next">
+									<a href="#" class="pagination-link">
+										<svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+											<path d="M8.33333 5.83329L12.5 9.99996L8.33333 14.1666" stroke="#1379F6" stroke-width="2"
+												stroke-linecap="round" stroke-linejoin="round" />
+										</svg>
+									</a>
+								</li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- -->
+			<section class="offers section-p">
+				<div class="container">
+					<div class="offers__block">
+						<div class="offers__cards">
+							<div class="offers-card offers-card_color card">
+								<div class="offers-card__content">
+									<div class="offers-card__desc">
+										<h3 class="name offers-card__name">Не можете найти нужный код?</h3>
+										<div class="offers-card__text text">
+											<p>Наш ИИ проанализирует описание вашего продукта и мгновенно предложит наиболее точный код ТН ВЭД
+												на основе таможенных правил и аналогичных случаев.</p>
+										</div>
+									</div>
+									<a href="#" class="offers-card__btn accent-btn">
+										<svg width="22" height="19" viewBox="0 0 22 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+											<path
+												d="M16.625 7.37053L16.4104 7.88947C16.3664 8.00877 16.2921 8.0893 16.1876 8.13105C16.083 8.17281 15.9785 8.17281 15.874 8.13105C15.7694 8.0893 15.6951 8.00877 15.6511 7.88947L15.4365 7.37053C15.2605 6.92912 15.0129 6.53246 14.6937 6.18053C14.3746 5.8286 14.0114 5.55719 13.6043 5.36632L12.977 5.06211C12.867 5.01439 12.7927 4.93088 12.7542 4.81158C12.7157 4.69228 12.7157 4.57298 12.7542 4.45368C12.7927 4.33439 12.867 4.25088 12.977 4.20316L13.5713 3.91684C13.9894 3.71404 14.3608 3.43368 14.6855 3.07579C15.0101 2.71789 15.2605 2.30632 15.4365 1.84105L15.6346 1.28632C15.6896 1.16702 15.7694 1.08351 15.874 1.03579C15.9785 0.98807 16.083 0.98807 16.1876 1.03579C16.2921 1.08351 16.3719 1.16702 16.4269 1.28632L16.625 1.84105C16.8011 2.30632 17.0514 2.71789 17.3761 3.07579C17.7007 3.43368 18.0721 3.71404 18.4903 3.91684L19.0845 4.20316C19.1946 4.25088 19.2689 4.33439 19.3074 4.45368C19.3459 4.57298 19.3459 4.69228 19.3074 4.81158C19.2689 4.93088 19.1946 5.01439 19.0845 5.06211L18.4573 5.36632C18.0501 5.55719 17.687 5.8286 17.3678 6.18053C17.0487 6.53246 16.8011 6.92912 16.625 7.37053ZM5.30136 3.68421C5.00424 3.68421 4.72912 3.76474 4.47602 3.92579C4.22292 4.08684 4.02208 4.30456 3.87352 4.57895C3.72496 4.85333 3.65068 5.15158 3.65068 5.47368V14.4211C3.65068 14.7432 3.72496 15.0414 3.87352 15.3158C4.02208 15.5902 4.22292 15.8079 4.47602 15.9689C4.72912 16.13 5.00424 16.2105 5.30136 16.2105H15.2054C15.5026 16.2105 15.7777 16.13 16.0308 15.9689C16.2839 15.8079 16.4847 15.5902 16.6333 15.3158C16.7818 15.0414 16.8561 14.7432 16.8561 14.4211V9.94737H18.5068V14.4211C18.5068 15.0653 18.3582 15.6618 18.0611 16.2105C17.764 16.7593 17.3623 17.1947 16.8561 17.5168C16.3499 17.8389 15.7997 18 15.2054 18H5.30136C4.70711 18 4.15689 17.8389 3.65068 17.5168C3.14447 17.1947 2.74281 16.7593 2.44568 16.2105C2.14856 15.6618 2 15.0653 2 14.4211V5.47368C2 4.82947 2.14856 4.23298 2.44568 3.68421C2.74281 3.13544 3.14447 2.7 3.65068 2.37789C4.15689 2.05579 4.70711 1.89474 5.30136 1.89474H11.0787V3.68421H5.30136Z"
+												fill="white" />
+										</svg>
+										<span>Найдите код с ИИ</span>
+									</a>
+								</div>
+								<div class="offers-card__right">
+									<div class="offers-card__image">
+										<img src="img/catalog/offers/image-1.svg" alt="фото">
+									</div>
+								</div>
+							</div>
+							<div class="offers-card card">
+								<div class="offers-card__content">
+									<div class="offers-card__desc">
+										<h3 class="name offers-card__name">Добавьте свой успешный случай таможенного оформления</h3>
+										<div class="offers-card__text text">
+											<p>Поделитесь своим опытом и получите вознаграждение. Ваш вклад помогает другим импортерам и
+												брокерам находить
+												правильные коды ТН ВЭД для схожих товаров.</p>
+										</div>
+									</div>
+									<div class="offers-card__items">
+										<div class="offers-card__item">
+											<div class="offers-card__item_icon">
+												<img src="img/catalog/offers/icon-1.svg" alt="иконка">
+											</div>
+											<p class="offers-card__item_text">Зарабатывайте бонусные кредиты</p>
+										</div>
+										<div class="offers-card__item">
+											<div class="offers-card__item_icon">
+												<img src="img/catalog/offers/icon-2.svg" alt="иконка">
+											</div>
+											<p class="offers-card__item_text">Получите значок проверенного участника</p>
+										</div>
+									</div>
+									<a href="#" class="offers-card__btn accent-btn">
+										<svg width="19" height="19" viewBox="0 0 19 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+											<path
+												d="M3.95898 9.50016H9.50065M9.50065 9.50016H15.0423M9.50065 9.50016V3.9585M9.50065 9.50016V15.0418"
+												stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+										</svg>
+										<span>Добавить кейс</span>
+									</a>
+								</div>
+								<div class="offers-card__right">
+									<div class="offers-card__image">
+										<img src="img/catalog/offers/image-2.svg" alt="фото">
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+
+		</main>
+
+		<footer class="footer">
+			<div class="container">
+				<div class="footer__block">
+					<div class="footer__top">
+						<div class="footer__info">
+							<a href="#" class="footer__logo"><img src="img/footer/logo.png" alt="лого"></a>
+							<div class="footer__desc">
+								<div class="footer__text text">
+									<p>Интеллектуальный инструмент для классификации кодов ТН ВЭД на базе ИИ</p>
+								</div>
+								<div class="footer__socials">
+									<a href="#" class="footer__social" target="_blank" rel="nofollow"><span class="box"><img
+												src="img/interface/tg-icon.svg" alt="телеграм"></span></a>
+									<a href="#" class="footer__social" target="_blank" rel="nofollow"><span class="box"><img
+												src="img/interface/vk.svg" alt="телеграм"></span></a>
+									<a href="#" class="footer__social" target="_blank" rel="nofollow"><span class="box"><img
+												src="img/interface/in-icon.svg" alt="телеграм"></span></a>
+								</div>
+							</div>
+						</div>
+						<div class="footer__cols">
+							<div class="footer__col">
+								<a href="#" class="footer__name">Продукт</a>
+								<div class="footer-menu">
+									<ul>
+										<li><a href="#">Цены</a></li>
+										<li><a href="#">Библиотека кейсов</a></li>
+										<li><a href="#">API Access</a></li>
+									</ul>
+								</div>
+							</div>
+							<div class="footer__col">
+								<a href="#" class="footer__name">Ресурсы</a>
+								<div class="footer-menu">
+									<ul>
+										<li><a href="#">Документация</a></li>
+										<li><a href="#">Руководство</a></li>
+										<li><a href="#">Поддержка</a></li>
+										<li><a href="#">Интеграция с API</a></li>
+									</ul>
+								</div>
+							</div>
+							<div class="footer__col">
+								<a href="#" class="footer__name">Компания</a>
+								<div class="footer-menu">
+									<ul>
+										<li><a href="#">Каталог</a></li>
+										<li><a href="#">О преокте</a></li>
+										<li><a href="#">ИИ-помощник</a></li>
+										<li><a href="#">Контакты</a></li>
+									</ul>
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="footer__bottom">
+						<p class="footer__copyright">© ТНВЭДИИ 2025. Все права защищены.</p>
+						<div class="footer__links">
+							<a href="#" class="footer__link" target="_blank">Privacy Policy</a>
+							<a href="#" class="footer__link" target="_blank">Terms of Service</a>
+							<a href="#" class="footer__link" target="_blank">Cookies Policy</a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</footer>
+
+	</div>
+
+	<script src="js/choices.min.js"></script>
+	<script src="js/script.js"></script>
+</body>
+
+</html>
